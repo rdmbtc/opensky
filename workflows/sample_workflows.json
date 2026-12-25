@@ -1,0 +1,23 @@
+{
+  "description": "Sample local Opensky workflows featured in the Dr RDM (@rdmdev) video. Paste each line into the Opensky bar.",
+  "workflows": [
+    {
+      "name": "find-text",
+      "save_command": "save workflow find-text [\"find on page\",\"type {{query}}\"]",
+      "run_example": "run workflow find-text with opensky",
+      "notes": "Opens in-page search and types your runtime query locally."
+    },
+    {
+      "name": "advance",
+      "save_command": "save workflow advance [\"expect selected Page 1\",\"click Next\",\"wait for selected Page 2\"]",
+      "run_example": "run workflow advance",
+      "notes": "Checks tab state before clicking Next so a repeat run cannot skip a page."
+    },
+    {
+      "name": "select-view",
+      "save_command": "save workflow select-view [\"wait for {{section}}\",\"click {{section}}\",\"expect {{heading}}\"]",
+      "run_example": "run workflow select-view {\"section\":\"Reports\",\"heading\":\"Overview\"}",
+      "notes": "Uses multiple named runtime inputs."
+    }
+  ]
+}
